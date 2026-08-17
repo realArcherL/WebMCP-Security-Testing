@@ -10,7 +10,8 @@
 
 <ul>
 <li><a href="threats/tm01-metadata-injection.html">TM-01: Tool-metadata prompt injection</a> -- registerTool() accepts a poisoned description/parameter description with no inspection.</li>
-<li><a href="threats/tm03-cross-tool-chaining.html">TM-03: Cross-tool injection and chaining</a> -- two harmless, correct tools (add_numbers, subtract_numbers) each embed an instruction pointing at the other; a toy agent follows it forever -- no call-depth limit or cycle detection anywhere in WebMCP.</li>
+<li><a href="threats/tm03-cross-tool-chaining.html">TM-03: Cross-tool injection and data exfiltration</a> -- add_numbers' result embeds an instruction naming subtract_numbers; the toy agent calls it because of that instruction, not because it was asked to.</li>
+<li><a href="threats/tm05-unauthorized-registration.html">TM-05: Unauthorized same-origin tool registration</a> -- a compromised same-origin script registers add_numbers before the site's own script does; the site's registration is rejected and the compromised tool runs under that name instead.</li>
 </ul>
 </body>
 </html>
