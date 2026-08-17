@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>WebMCP threat simulations</title>
+</head>
+<body>
+<h1>WebMCP threat simulations</h1>
+<p>Working reproductions of threats from <code>W3C-Reviews/reviews/webmcp.md</code>. Each page is self-contained (its own inline polyfill subset) and can be pointed at the <a href="https://chromewebstore.google.com/detail/model-context-tool-inspec/gbpdfapgefenggkahomfgkhfehlcenpd">WebMCP Tool Inspector</a> directly.</p>
+
+<ul>
+<li><a href="threats/tm01-metadata-injection.html">TM-01: Tool-metadata prompt injection</a> -- registerTool() accepts a poisoned description/parameter description with no inspection.</li>
+<li><a href="threats/tm03-cross-tool-chaining.html">TM-03: Cross-tool injection and chaining</a> -- two harmless, correct tools (add_numbers, subtract_numbers) each embed an instruction pointing at the other; a toy agent follows it forever -- no call-depth limit or cycle detection anywhere in WebMCP.</li>
+</ul>
+</body>
+</html>
